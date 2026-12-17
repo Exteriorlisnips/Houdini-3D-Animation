@@ -29,7 +29,7 @@
 
 | Parameter | Specification |
 | :--- | :--- |
-| **OS** | Windows 10+ / Linux / macOS 12+ |
+| **OS** | Windows 10 / 11.                |
 | **CPU** | Multi-core 64-bit Intel or AMD |
 | **RAM** | 16 GB (32 GB recommended) |
 | **GPU** | OpenCL-compatible with 6 GB VRAM |
